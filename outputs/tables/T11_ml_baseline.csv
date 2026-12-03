@@ -1,0 +1,7 @@
+model,threshold_rule,threshold,n,positives,prevalence_pct,roc_auc,pr_auc,precision,recall,specificity,f1,kappa,tp,fp,fn,tn
+Logistic regression (class-weighted),Default threshold (0.5),0.5,110801,1323,1.19,0.776,0.054,0.031,0.689,0.739,0.059,0.037,911,28537,412,80941
+Logistic regression (class-weighted),Threshold maximising F1,0.868,110801,1323,1.19,0.776,0.054,0.084,0.169,0.978,0.113,0.098,224,2427,1099,107051
+Gradient boosting (class-weighted),Default threshold (0.5),0.5,110801,1323,1.19,0.758,0.059,0.034,0.633,0.783,0.064,0.043,837,23805,486,85673
+Gradient boosting (class-weighted),Threshold maximising F1,0.786,110801,1323,1.19,0.758,0.059,0.118,0.129,0.988,0.123,0.112,171,1284,1152,108194
+Gradient boosting (random oversampling),Default threshold (0.5),0.5,110801,1323,1.19,0.761,0.061,0.036,0.61,0.802,0.068,0.046,807,21642,516,87836
+Gradient boosting (random oversampling),Threshold maximising F1,0.793,110801,1323,1.19,0.761,0.061,0.104,0.16,0.983,0.126,0.113,212,1823,1111,107655

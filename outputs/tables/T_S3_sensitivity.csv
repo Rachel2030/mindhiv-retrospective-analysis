@@ -1,0 +1,19 @@
+Analysis,Exposure,Outcome,n,events,Adjusted OR (95% CI),p
+Active on ART only,Depressive symptoms (PHQ-9 ≥5),Suboptimal adherence (latest),71655,443,3.28 (2.04–5.27),<0.001
+Active on ART only,Depressive symptoms (PHQ-9 ≥5),Viral load ≥1000 (latest),70185,1401,3.62 (2.40–5.46),<0.001
+Active on ART only,Depressive symptoms (PHQ-9 ≥5),Viral load ≥1000 ≤12 mo after screen,31907,499,1.91 (1.24–2.93),0.003
+Active on ART only,Anxiety symptoms (GAD-7 ≥5),Suboptimal adherence (latest),63575,405,1.35 (0.64–2.83),0.429
+Active on ART only,Anxiety symptoms (GAD-7 ≥5),Viral load ≥1000 (latest),62262,1298,2.10 (1.49–2.97),<0.001
+Active on ART only,Anxiety symptoms (GAD-7 ≥5),Viral load ≥1000 ≤12 mo after screen,26910,440,1.30 (0.80–2.13),0.292
+Adults ≥18 y only,Depressive symptoms (PHQ-9 ≥5),Suboptimal adherence (latest),81659,789,3.51 (2.40–5.13),<0.001
+Adults ≥18 y only,Depressive symptoms (PHQ-9 ≥5),Viral load ≥1000 (latest),79138,2361,3.67 (2.73–4.93),<0.001
+Adults ≥18 y only,Depressive symptoms (PHQ-9 ≥5),Viral load ≥1000 ≤12 mo after screen,35209,864,1.85 (1.22–2.80),0.004
+Adults ≥18 y only,Anxiety symptoms (GAD-7 ≥5),Suboptimal adherence (latest),70379,670,1.73 (1.03–2.90),0.039
+Adults ≥18 y only,Anxiety symptoms (GAD-7 ≥5),Viral load ≥1000 (latest),68382,1957,2.24 (1.57–3.19),<0.001
+Adults ≥18 y only,Anxiety symptoms (GAD-7 ≥5),Viral load ≥1000 ≤12 mo after screen,28927,697,1.08 (0.68–1.71),0.743
+Excluding patients on ART <1 year,Depressive symptoms (PHQ-9 ≥5),Suboptimal adherence (latest),76205,684,3.82 (2.61–5.61),<0.001
+Excluding patients on ART <1 year,Depressive symptoms (PHQ-9 ≥5),Viral load ≥1000 (latest),75845,2070,3.99 (2.87–5.56),<0.001
+Excluding patients on ART <1 year,Depressive symptoms (PHQ-9 ≥5),Viral load ≥1000 ≤12 mo after screen,33625,729,1.77 (1.04–2.99),0.034
+Excluding patients on ART <1 year,Anxiety symptoms (GAD-7 ≥5),Suboptimal adherence (latest),66255,595,1.81 (1.02–3.20),0.042
+Excluding patients on ART <1 year,Anxiety symptoms (GAD-7 ≥5),Viral load ≥1000 (latest),66028,1744,2.32 (1.50–3.59),<0.001
+Excluding patients on ART <1 year,Anxiety symptoms (GAD-7 ≥5),Viral load ≥1000 ≤12 mo after screen,27998,604,1.11 (0.63–1.96),0.724

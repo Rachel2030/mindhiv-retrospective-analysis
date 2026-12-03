@@ -1,0 +1,12 @@
+Measure,Value
+Facilities (any patients),89
+Facilities with ≥1 screened patient,88
+Facilities with ≥5 PHQ-9 screens,87
+"Screening coverage, median (IQR) %",62.9 (47.7–75.7)
+"Screening coverage, range %",0.0–93.6
+"Coverage among active patients, median (IQR) % (facilities with ≥20 active)",97.0 (88.8–99.4)
+Facilities with <80% of active patients screened,12
+"Depressive-symptom positivity, median (IQR) %",1.4 (0.5–2.6)
+Facilities with 0 positive PHQ-9 screens,13
+Facilities above upper 99.8% funnel limit (PHQ-9),12
+Facilities below lower 99.8% funnel limit (PHQ-9),18

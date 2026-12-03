@@ -1,0 +1,8 @@
+step,records,facilities
+Records in CIHEB extract,265706,89
+After removing exact duplicate rows,198150,89
+After removing within-facility duplicate patients,198132,89
+After removing cross-facility duplicates (latest record kept),195156,89
+After excluding records with missing/implausible sex or age,195149,89
+Analytic cohort (unique patients),195149,89
+  of whom screened with PHQ-9 and/or GAD-7,88077,88
